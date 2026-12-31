@@ -252,4 +252,4 @@ This version is not compatible with files made by earlier versions, which used a
 
 ## Author
 
-Mario Gianota
+Mario Gianota. Harness by Claude and ChatGPT.
